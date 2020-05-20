@@ -204,6 +204,10 @@ public class PlayerGrantEvent extends AquaEvent {
     public boolean isCancelled() {
         throw new IllegalPluginAccessException("API is not registered");
     }
+
+    public boolean setCancelled(boolean value) {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
 }
 ```
 ```java
@@ -238,6 +242,10 @@ public class PlayerPunishEvent extends AquaEvent {
     public boolean isCancelled() {
         throw new IllegalPluginAccessException("API is not registered");
     }
+
+    public boolean setCancelled(boolean value) {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
 }
 ```
 ```java
@@ -257,6 +265,10 @@ public class PlayerUnPunishEvent extends AquaEvent {
     public boolean isCancelled() {
         throw new IllegalPluginAccessException("API is not registered");
     }
+
+    public boolean setCancelled(boolean value) {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
 }/**
  * Event called whenever player or console tries to un-punish someone
  */
@@ -271,6 +283,10 @@ public class PlayerUnPunishEvent extends AquaEvent {
     }
 
     public boolean isCancelled() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean setCancelled(boolean value) {
         throw new IllegalPluginAccessException("API is not registered");
     }
 }
@@ -294,6 +310,10 @@ public class PlayerReportEvent extends AquaEvent {
     }
 
     public boolean isCancelled() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean setCancelled(boolean value) {
         throw new IllegalPluginAccessException("API is not registered");
     }
 }

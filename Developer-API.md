@@ -42,34 +42,6 @@ Now you have access to different methods showed bellow.
     public boolean isVanished() 
     public boolean isInStaffMode()
 ```
-# Rank Data Usage
-`RankData` is a cached object which can be get from an instance of `AquaCoreAPI` class.
-
-Getting any server's rank info
-`RankData rankData = AquaCoreAPI.INSTANCE.getRankByName(String);`
-
-Getting player's highest rank
-`RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
-
-Now you have access to different methods showed bellow.
-```java
-    public ChatColor getColor() 
-    public String getPrefix() 
-    public String getSuffix()
-    public String getName() 
-    public boolean hasPermission(String value) 
-    public boolean hasInheritance(String value)
-    public String getDisplayName() 
-    public ChatColor getChatColor()
-    public boolean isGlobal()
-    public boolean isBungee()
-    public boolean isDefaultRank()
-    public boolean isPurchasable()
-    public List<String> getServers() 
-    public List<String> getBungeePermissions() 
-    private List<String> getAllPermissions()
-    private List<String> getAvailablePermissions()
-```
 # GlobalPlayer Usage
 AquaCore provides player's data which can be accessed from any server if player is connected to any synced server via Redis. This data is stored into `GlobalPlayer` object.
 
@@ -99,4 +71,33 @@ Now you have access to different methods showed bellow.
     public String getDisplayName()
     public void sendMessage(String message) 
     public void playSound(String sound) 
+```
+
+# Rank Data Usage
+`RankData` is a cached object which can be get from an instance of `AquaCoreAPI` class.
+
+Getting any server's rank info
+`RankData rankData = AquaCoreAPI.INSTANCE.getRankByName(String);`
+
+Getting player's highest rank
+`RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
+
+Now you have access to different methods showed bellow.
+```java
+    public ChatColor getColor() 
+    public String getPrefix() 
+    public String getSuffix()
+    public String getName() 
+    public boolean hasPermission(String value) 
+    public boolean hasInheritance(String value)
+    public String getDisplayName() 
+    public ChatColor getChatColor()
+    public boolean isGlobal()
+    public boolean isBungee()
+    public boolean isDefaultRank()
+    public boolean isPurchasable()
+    public List<String> getServers() 
+    public List<String> getBungeePermissions() 
+    private List<String> getAllPermissions()
+    private List<String> getAvailablePermissions()
 ```

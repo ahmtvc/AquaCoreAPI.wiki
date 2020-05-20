@@ -9,6 +9,7 @@ AquaCore has its own public API for all the developers out there. Here you have 
   * [Getting offline player's punish data](#offline-punishdata-usage)
 * [Rank Data](#rank-data-usage)
   * [Usage](#rank-data-usage)
+* [Events](#events)
 
 ![Design](https://i.imgur.com/L0ADn4x.png)
 
@@ -177,5 +178,135 @@ Once you have initialized this object you will have access to different methods 
     public Punishment getActiveBan()
     public Punishment getActiveMute()
     public Punishment getActiveBlacklist() 
+```
+# Events
+AquaCore contains custom events which are called when the plugin performs some actions.
+Here is the list of all events.
+
+```java
+/**
+ * Event called whenever player or console grants a rank
+ */
+public class PlayerGrantEvent extends AquaEvent {
+
+    public Grant getGrant() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public PlayerData getTargetData() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public CommandSender getExecutor() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean isCancelled() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```
+``java
+/**
+ * Event called whenever player gets access to operator ot gets access of operator removed
+ */
+public class PlayerOpChangeEvent extends AquaEvent {
+
+    public Player getPlayer() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean isOped() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```
+```java
+/**
+ * Event called whenever player or console tries to punish someone
+ */
+public class PlayerPunishEvent extends AquaEvent {
+
+    public OfflinePunishData getData() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public Punishment getPunishment() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean isCancelled() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```
+```java
+/**
+ * Event called whenever player or console tries to un-punish someone
+ */
+public class PlayerUnPunishEvent extends AquaEvent {
+
+    public OfflinePunishData getData() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public Punishment getPunishment() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean isCancelled() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}/**
+ * Event called whenever player or console tries to un-punish someone
+ */
+public class PlayerUnPunishEvent extends AquaEvent {
+
+    public OfflinePunishData getData() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public Punishment getPunishment() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean isCancelled() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```
+```java
+/**
+ * Event called whenever player tries to report global player [defined as getHacker()]
+ */
+public class PlayerReportEvent extends AquaEvent {
+
+    public Player getPlayer() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public GlobalPlayer getHacker() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public String getReason() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean isCancelled() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```
+```java
+/**
+ * Event called whenever a staff player execute vanish command
+ */
+public class VanishUpdateEvent extends AquaEvent {
+
+    public Player getPlayer() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
 ```
 

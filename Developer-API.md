@@ -25,7 +25,6 @@ From now on you have access to different methods from already created object "pl
     public void loadAttachments(Player player)
     public List<Grant> getActiveGrants()
     public boolean hasRank(RankData rankData) 
-    @NonNull
     public RankData getHighestRank() 
     public String getLastSeenAgo() 
     public ChatColor getNameColor() 

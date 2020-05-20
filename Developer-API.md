@@ -78,7 +78,8 @@ Now you have access to different methods showed bellow.
 Example:
 ```java
 PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);
-PunishData punishData = playerData.getPunishData();```
+PunishData punishData = playerData.getPunishData();
+```
 
 Now you have access to different methods showed bellow.
 ```java

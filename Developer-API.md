@@ -126,17 +126,21 @@ Now you have access to different methods showed bellow.
 # Offline PunishData Usage
 If the player is not cached AquaCore provides an object which can be initialized to get punish data of offline player.
 Please note that this object uses database connection and all methods needs to be **called async**.
-To get such object you need the following code:
 
-String parsed as a argument is player's name.
+To get such object you need the following code [String parsed as argument is player's name]:
+
+Loading all punishments
 ```java
-
-Loading all punishments:
 OfflinePunishData data = new OfflinePunishData(String).load();
-Loading active punishments only:
+```
+Loading active punishments only
+```java
 OfflinePunishData data = new OfflinePunishData(String).load(true);
-Loading alts as well:
+```
+Loading alts as well
+```java
 OfflinePunishData data = new OfflinePunishData(String).load().loadAlts();
+OfflinePunishData data = new OfflinePunishData(String).load(false).loadAlts();
 ```
 
 Once you have initialized this object you will have access to different methods showed bellow.

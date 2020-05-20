@@ -1,11 +1,12 @@
 AquaCore has its own public API for all the developers out there. Here you have explanation on how to use the API and easily get AquaCore info into your plugin. Most of the methods in API are read-only.
 # Usage guide
 * [Adding AquaCore to your project](#adding-dependency)
-* **PlayerData**
-  * [Player Data](#playerdata-usage)
-* [Getting information about rank data](#rank-data-usage)
-* [Getting information about global player](#globalplayer-usage)
-* [Getting information about punishments](#punishments-usage)
+* **Player Data**
+  * [Player's data](#playerdata-usage)
+  * [Player's punish data](#punishdata-usage)
+  * [GlobalPlayer's data](#globalplayer-usage)
+* **Rank Data**
+  * [Usage](#rank-data-usage)
 
 ![Design](https://i.imgur.com/L0ADn4x.png)
 

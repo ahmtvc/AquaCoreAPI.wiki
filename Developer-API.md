@@ -183,6 +183,7 @@ Once you have initialized this object you will have access to different methods 
 AquaCore contains custom events which are called when the plugin performs some actions.
 Here is the list of all events.
 
+### PlayerGrantEvent 
 ```java
 /**
  * Event called whenever player or console grants a rank
@@ -210,6 +211,7 @@ public class PlayerGrantEvent extends AquaEvent {
     }
 }
 ```
+### PlayerOpChangeEvent 
 ```java
 /**
  * Event called whenever player gets access to operator ot gets access of operator removed
@@ -225,6 +227,7 @@ public class PlayerOpChangeEvent extends AquaEvent {
     }
 }
 ```
+### PlayerPunishEvent 
 ```java
 /**
  * Event called whenever player or console tries to punish someone
@@ -248,6 +251,7 @@ public class PlayerPunishEvent extends AquaEvent {
     }
 }
 ```
+### PlayerUnPunishEvent 
 ```java
 /**
  * Event called whenever player or console tries to un-punish someone
@@ -269,7 +273,10 @@ public class PlayerUnPunishEvent extends AquaEvent {
     public boolean setCancelled(boolean value) {
         throw new IllegalPluginAccessException("API is not registered");
     }
-}/**
+}
+### PlayerUnPunishEvent 
+```java
+/**
  * Event called whenever player or console tries to un-punish someone
  */
 public class PlayerUnPunishEvent extends AquaEvent {
@@ -291,6 +298,7 @@ public class PlayerUnPunishEvent extends AquaEvent {
     }
 }
 ```
+### PlayerReportEvent 
 ```java
 /**
  * Event called whenever player tries to report global player [defined as getHacker()]
@@ -318,6 +326,7 @@ public class PlayerReportEvent extends AquaEvent {
     }
 }
 ```
+### VanishUpdateEvent 
 ```java
 /**
  * Event called whenever a staff player execute vanish command

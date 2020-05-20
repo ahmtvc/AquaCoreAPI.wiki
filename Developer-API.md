@@ -150,8 +150,7 @@ Now you have access to different methods shown bellow.
     private List<String> getAvailablePermissions()
 ```
 # Offline PunishData Usage
-If the player is not cached AquaCore provides an object which can be initialized to get punish data of offline player.
-Please note that this object uses database connection and all methods needs to be **called async**.
+If the player is not cached AquaCore provides an object which can be initialized to get punish data of offline players. Please note that this object uses database connection and all methods need to be **called async**.
 
 To get such object you need the following code [String parsed as argument is player's name]:
 

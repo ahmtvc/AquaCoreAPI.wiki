@@ -82,6 +82,27 @@ Getting any server's rank info
 Getting player's highest rank
 `RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
 
+# PunishData Usage
+`PunishData` is a object which can be accessed via `PlayerData`. Once you get `PlayerData` you will have access to a new method (`getPunishData`)
+
+Ex: 
+`PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
+`PunishData punishData = playerData.getPunishData()`
+
+Now you have access to different methods showed bellow.
+```java
+    public Set<Punishment> getPunishments()
+    public boolean isBanned()
+    public boolean isIPBanned()
+    public boolean isBlacklisted()
+    public boolean isWarned() 
+    public boolean isMuted() 
+    public Punishment getActiveBan()
+    public Punishment getActiveMute()
+    public Punishment getActiveBlacklist() 
+    public List<Punishment> getPunishments(PunishmentType type)
+```
+
 Now you have access to different methods showed bellow.
 ```java
     public ChatColor getColor() 

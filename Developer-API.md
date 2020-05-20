@@ -16,7 +16,7 @@ AquaCore has its own public API for all the developers out there. Here you have 
 To add AquaCoreAPI dependency simply download the jar [here](https://www.mc-market.org/resources/) and than add it your IDEA project dependencies.
 When the plugin is enabled, an instance of AquaCoreAPI can be obtained statically from the AquaCoreAPI class. (ex: `AquaCoreAPI.INSTANCE`)
 
-#Grants Usage
+# Grants Usage
 All player ranks are handled by the grant system.
 The player can have one or more grants, all permissions from the grants will be synchronized and the grant with the highest rank weight will be displayed and used as a player's main grant/rank.
 Grant system will contain all granted/removed/expired rank's data

@@ -86,9 +86,10 @@ Getting player's highest rank
 `PunishData` is a object which can be accessed via `PlayerData`. Once you get `PlayerData` you will have access to a new method (`getPunishData`)
 
 Ex: 
-`PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 
-`PunishData punishData = playerData.getPunishData()`
+```java
+PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
+PunishData punishData = playerData.getPunishData()```
 
 Now you have access to different methods showed bellow.
 ```java

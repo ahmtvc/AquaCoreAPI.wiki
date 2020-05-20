@@ -8,12 +8,13 @@ AquaCore has its own public API for all the developers out there. Here you have 
 
 ![Design](https://i.imgur.com/L0ADn4x.png)
 
-# Adding Dependency
+## Adding Dependency
 To add AquaCoreAPI dependency simply download the jar [here](https://www.mc-market.org/resources/) and than add it your IDEA project dependencies.
+When the plugin is enabled, an instance of AquaCoreAPI can be obtained statically from the AquaCoreAPI class. (ex: AquaCoreAPI.INSTANCE)
 
-# Player Data Usage
-`PlayerData object is related to online player and requires UUID to be accessed.
-To get access to specific player's data use the following code.
+## Player Data Usage
+# PlayerData object is related to online player and requires UUID to be accessed.
+# To get access to specific player's data use the following code.
 
-PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
+`PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 

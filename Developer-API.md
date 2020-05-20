@@ -88,7 +88,7 @@ Getting player's highest rank
 Ex: 
 
 ```java
-PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
+PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);
 PunishData punishData = playerData.getPunishData()```
 
 Now you have access to different methods showed bellow.

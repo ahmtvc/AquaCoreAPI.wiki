@@ -1,4 +1,4 @@
-This documentation will  list all plugins permissions, configuration placeholders and other things so that there is not so much confusion in relation to AquaCore and how to setup everything. This channel will list all the permissions, placeholders for use in configuration files.
+This documentation will  list all plugins permissions, configuration placeholders and other things so that there is not so much confusion in relation to AquaCore and how to setup everything. The documentation will list all the permissions, placeholders for use in configuration files.
 
 If you still have any questions what something exactly does, feel free to join [our discord](https://discord.gg/kFUqPAj) for support. This documentation will get updated with newest information and if you notice any typos or misleading (not clear) information about something, [contact us](https://discord.gg/kFUqPAj) and we will try to fix it as soon as possible.
 

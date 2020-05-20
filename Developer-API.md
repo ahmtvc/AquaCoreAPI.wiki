@@ -15,5 +15,5 @@ To add AquaCoreAPI dependency simply download the jar [here](https://www.mc-mark
 `PlayerData object is related to online player and requires UUID to be accessed.
 To get access to specific player's data use the following code.
 
-PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);
-`
+PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
+

@@ -19,7 +19,7 @@ To get access to specific player's data use the following code.
 `PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 
 From now on you have access to different methods from already created object "playerData".
-`
+```java
     public boolean hasPermission(String permission)
     public boolean hasDefaultGrant() 
     public void loadAttachments(Player player)
@@ -40,4 +40,4 @@ From now on you have access to different methods from already created object "pl
     public void setNameTag(boolean value) 
     public boolean isVanished() 
     public boolean isInStaffMode()
-`
+```

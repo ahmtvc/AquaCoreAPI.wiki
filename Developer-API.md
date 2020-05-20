@@ -206,7 +206,7 @@ public class PlayerGrantEvent extends AquaEvent {
     }
 }
 ```
-``java
+```java
 /**
  * Event called whenever player gets access to operator ot gets access of operator removed
  */

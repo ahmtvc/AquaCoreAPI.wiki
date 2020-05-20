@@ -2,6 +2,7 @@ AquaCore has its own public API for all the developers out there. Here you have 
 # Usage guide
 * [Adding AquaCore to your project](#adding-dependency)
 * [Player Data](#playerdata-usage)
+  * [About grants](#grants-usage)
   * [Player's data](#playerdata-usage)
   * [GlobalPlayer's data](#globalplayer-usage)
   * [Player's punish data](#punishdata-usage)
@@ -14,6 +15,25 @@ AquaCore has its own public API for all the developers out there. Here you have 
 # Adding Dependency
 To add AquaCoreAPI dependency simply download the jar [here](https://www.mc-market.org/resources/) and than add it your IDEA project dependencies.
 When the plugin is enabled, an instance of AquaCoreAPI can be obtained statically from the AquaCoreAPI class. (ex: `AquaCoreAPI.INSTANCE`)
+
+#Grants Usage
+All player ranks are handled by the grant system.
+The player can have one or more grants, all permissions from the grants will be synchronized and the grant with the highest rank weight will be displayed and used as a player's main grant/rank.
+Grant system will contain all granted/removed/expired rank's data
+
+To get `Grant`as a object you need to access `PlayerData` object first, [read here](#playerdata-usage).
+
+Once you get to the `Grant` object you will have access to different methods showed bellow.
+```java
+    public boolean hasExpired() 
+    public boolean isActiveSomewhere() 
+    public boolean isPermanent()
+    /*If server is "Global", grant is global*/
+    public String getServer()
+    public String getNiceDuration()
+    public String getNiceExpire()
+    public RankData getRank() 
+```
 
 # PlayerData Usage
 PlayerData object is related to online player and requires `UUID` to be accessed.

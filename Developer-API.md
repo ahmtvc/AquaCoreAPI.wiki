@@ -72,7 +72,9 @@ Now you have access to different methods showed bellow.
 AquaCore provides player's data which can be accessed from any server if player is connected to any synced server via Redis. This data is stored into `GlobalPlayer` object.
 
 To get someone's global data use one of the next methods:
+
 This method requires UUID or String(player's name) as argument.
+
 `GlobalPlayer globalPlayer = AquaCoreAPI.INSTANCE.getGlobalPlayer(UUID|String);`
 
 Now you have access to different methods showed bellow.

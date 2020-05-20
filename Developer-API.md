@@ -19,5 +19,25 @@ To get access to specific player's data use the following code.
 `PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 
 From now on you have access to different methods from already created object "playerData".
-`* getActiveGrants()
+`
+    public boolean hasPermission(String permission)
+    public boolean hasDefaultGrant() 
+    public void loadAttachments(Player player)
+    public List<Grant> getActiveGrants()
+    public boolean hasRank(RankData rankData) 
+    @NonNull
+    public RankData getHighestRank() 
+    public String getLastSeenAgo() 
+    public ChatColor getNameColor() 
+    public Tag getTag()
+    public int getCoins() 
+    public void setCoins(int amount)
+    public void addCoins(int amount)
+    public void removeCoins(int amount)
+    public String getTagColor() 
+    public ChatColor getChatColor() 
+    public boolean isNameTag()
+    public void setNameTag(boolean value) 
+    public boolean isVanished() 
+    public boolean isInStaffMode()
 `

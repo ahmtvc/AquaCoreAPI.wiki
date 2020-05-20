@@ -122,7 +122,7 @@ Now you have access to different methods shown bellow.
     public List<Punishment> getPunishments(PunishmentType type)
 ```
 # Rank Data Usage
-`RankData` is a cached object which can be get from an instance of `AquaCoreAPI` class.
+RankData is a cached object which can be obtained from an instance of AquaCoreAPI class.
 
 Getting any server's rank info
 `RankData rankData = AquaCoreAPI.INSTANCE.getRankByName(String);`

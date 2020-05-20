@@ -3,8 +3,9 @@ AquaCore has its own public API for all the developers out there. Here you have 
 * [Adding AquaCore to your project](#adding-dependency)
 * [Player Data](#playerdata-usage)
   * [Player's data](#playerdata-usage)
-  * [Player's punish data](#punishdata-usage)
   * [GlobalPlayer's data](#globalplayer-usage)
+  * [Player's punish data](#punishdata-usage)
+  * [Getting offline player's punish data](#offline-punishdata-usage)
 * [Rank Data](#rank-data-usage)
   * [Usage](#rank-data-usage)
 
@@ -122,3 +123,35 @@ Now you have access to different methods showed bellow.
     private List<String> getAllPermissions()
     private List<String> getAvailablePermissions()
 ```
+# Offline PunishData Usage
+If the player is not cached AquaCore provides an object which can be initialized to get punish data of offline player.
+Please note that this object uses database connection and all methods needs to be **called async**.
+To get such object you need the following code:
+
+String parsed as a argument is player's name.
+```java
+
+Loading all punishments:
+OfflinePunishData data = new OfflinePunishData(String).load();
+Loading active punishments only:
+OfflinePunishData data = new OfflinePunishData(String).load(true);
+Loading alts as well:
+OfflinePunishData data = new OfflinePunishData(String).load().loadAlts();
+```
+
+Once you have initialized this object you will have access to different methods showed bellow.
+```java
+    public List<Punishment> getPunishments() 
+    public List<Alt> getAlts()
+    public int getPunishPriority() 
+    public Alt getAlt(UUID uuid) 
+    public boolean isBanned()
+    public boolean isIPBanned() 
+    public boolean isBlacklisted() 
+    public boolean isWarned() 
+    public boolean isMuted()
+    public Punishment getActiveBan()
+    public Punishment getActiveMute()
+    public Punishment getActiveBlacklist() 
+```
+

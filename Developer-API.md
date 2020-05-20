@@ -41,10 +41,11 @@ Now you have access to different methods showed bellow.
     public boolean isInStaffMode()
 ```
 # Rank Data Usage
-RankData is a cached object which get can be get from an instance of AquaCoreAPI class.
+`RankData` is a cached object which can be get from an instance of `AquaCoreAPI` class.
 
-Getting any rank info
+Getting any server's rank info
 `RankData rankData = AquaCoreAPI.INSTANCE.getRankByName(String);`
+
 Getting player's highest rank
 `RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
 
@@ -58,4 +59,12 @@ Now you have access to different methods showed bellow.
     public boolean hasInheritance(String value)
     public String getDisplayName() 
     public ChatColor getChatColor()
+    public boolean isGlobal()
+    public boolean isBungee()
+    public boolean isDefaultRank()
+    public boolean isPurchasable()
+    public List<String> getServers() 
+    public List<String> getBungeePermissions() 
+    private List<String> getAllPermissions()
+    private List<String> getAvailablePermissions()
 ```

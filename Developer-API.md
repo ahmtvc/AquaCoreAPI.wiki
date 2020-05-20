@@ -100,7 +100,7 @@ Now you have access to different methods shown bellow.
     public void playSound(String sound) 
 ```
 # PunishData Usage
-`PunishData` is a object which can be accessed via `PlayerData`. Once you get `PlayerData` you will have access to a new method (`getPunishData`)
+`PunishData` is an object which can be accessed via `PlayerData`. Once you get `PlayerData` you will have access to a new method (`getPunishData`)
 
 Example:
 ```java

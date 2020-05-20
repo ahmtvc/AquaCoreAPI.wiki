@@ -13,12 +13,12 @@ To add AquaCoreAPI dependency simply download the jar [here](https://www.mc-mark
 When the plugin is enabled, an instance of AquaCoreAPI can be obtained statically from the AquaCoreAPI class. (ex: AquaCoreAPI.INSTANCE)
 
 # Player Data Usage
-PlayerData object is related to online player and requires UUID to be accessed.
+PlayerData object is related to online player and requires `UUID` to be accessed.
 To get access to specific player's data use the following code.
 
 `PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 
-From now on you have access to different methods from already created object "playerData".
+Now you have access to different methods showed bellow.
 ```java
     public boolean hasPermission(String permission)
     public boolean hasDefaultGrant() 
@@ -39,4 +39,23 @@ From now on you have access to different methods from already created object "pl
     public void setNameTag(boolean value) 
     public boolean isVanished() 
     public boolean isInStaffMode()
+```
+# Rank Data Usage
+RankData is a cached object which get can be get from an instance of AquaCoreAPI class.
+
+Getting any rank info
+`RankData rankData = AquaCoreAPI.INSTANCE.getRankByName(String);`
+Getting player's highest rank
+`RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
+
+Now you have access to different methods showed bellow.
+```java
+    public ChatColor getColor() 
+    public String getPrefix() 
+    public String getSuffix()
+    public String getName() 
+    public boolean hasPermission(String value) 
+    public boolean hasInheritance(String value)
+    public String getDisplayName() 
+    public ChatColor getChatColor()
 ```

@@ -10,6 +10,12 @@ AquaCore has its own public API for all the developers out there. Here you have 
 * [Rank Data](#rank-data-usage)
   * [Usage](#rank-data-usage)
 * [Events](#events)
+  * [PlayerGrantEvent](PlayerGrantEvent)
+  * [PlayerOpChangeEvent](PlayerOpChangeEvent)
+  * [PlayerPunishEvent](PlayerPunishEvent)
+  * [PlayerUnPunishEvent](PlayerUnPunishEvent)
+  * [PlayerReportEvent](PlayerReportEvent)
+  * [VanishUpdateEvent](VanishUpdateEvent)
 
 ![Design](https://i.imgur.com/L0ADn4x.png)
 

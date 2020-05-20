@@ -6,5 +6,7 @@ AquaCore has its own public API for all the developers out there. Here you have 
 * [Getting information about global player](#global-player-usage)
 * [Getting information about punishments](#punishments-usage)
 
+![Design](https://i.imgur.com/L0ADn4x.png)
+
 # Adding Dependency
 If you're using Maven, simply add this to the dependencies section of your POM.

@@ -17,7 +17,7 @@ To add AquaCoreAPI dependency simply download the jar [here](https://www.mc-mark
 When the plugin is enabled, an instance of AquaCoreAPI can be obtained statically from the AquaCoreAPI class. (ex: `AquaCoreAPI.INSTANCE`)
 
 # Grants Usage
-All player ranks are handled by the grant system.
+All player's ranks are handled by the grant system.
 The player can have one or more grants, all permissions from the grants will be synchronized and the grant with the highest rank weight will be displayed and used as a player's main grant/rank.
 Grant system will contain all granted/removed/expired rank's data
 

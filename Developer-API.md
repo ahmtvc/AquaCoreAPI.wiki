@@ -20,7 +20,7 @@ AquaCore has its own public API for all the developers out there. Here you have 
 ![Design](https://i.imgur.com/L0ADn4x.png)
 
 # Adding Dependency
-To add AquaCoreAPI dependency simply download the jar [here](https://www.mc-market.org/resources/) and than add it your IDEA project dependencies.
+To add AquaCoreAPI dependency simply download the jar [here](https://github.com/FaceSlap02/AquaCoreAPI/raw/master/release/AquaCoreAPI.jar) and than add it your IDEA project dependencies.
 When the plugin is enabled, an instance of AquaCoreAPI can be obtained statically from the AquaCoreAPI class. (ex: `AquaCoreAPI.INSTANCE`)
 
 # Grants Usage

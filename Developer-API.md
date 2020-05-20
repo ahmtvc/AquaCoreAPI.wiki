@@ -79,15 +79,22 @@ This method requires UUID or String(player's name) as argument.
 
 Now you have access to different methods showed bellow.
 ```java
+    public String getName()
+    public String getAddress()
+    public List<String> getPermissions()
     public int getRankWeight()
-    public int getPunishPriority()
-    public int getVanishPriority() 
+    public int getPunishPriority() 
+    public int getVanishPriority()
     public boolean isStaffChatAlerts() 
+    public boolean isOp() 
+    public boolean hasPermission(String value) 
     public boolean isAdminChatAlerts()
-    public boolean isHelpopAlerts() 
-    public boolean isReportAlerts()
-    public boolean isNameMCVerified() 
-    public String getRankName() 
+    public boolean isHelpopAlerts()
+    public boolean isReportAlerts() 
+    public boolean isNameMCVerified()
+    public String getRankName()
     public String getLastServer() 
     public String getDisplayName()
+    public void sendMessage(String message) 
+    public void playSound(String sound) 
 ```

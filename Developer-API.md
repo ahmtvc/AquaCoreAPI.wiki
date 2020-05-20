@@ -72,16 +72,6 @@ Now you have access to different methods showed bellow.
     public void sendMessage(String message) 
     public void playSound(String sound) 
 ```
-
-# Rank Data Usage
-`RankData` is a cached object which can be get from an instance of `AquaCoreAPI` class.
-
-Getting any server's rank info
-`RankData rankData = AquaCoreAPI.INSTANCE.getRankByName(String);`
-
-Getting player's highest rank
-`RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
-
 # PunishData Usage
 `PunishData` is a object which can be accessed via `PlayerData`. Once you get `PlayerData` you will have access to a new method (`getPunishData`)
 
@@ -103,6 +93,14 @@ Now you have access to different methods showed bellow.
     public Punishment getActiveBlacklist() 
     public List<Punishment> getPunishments(PunishmentType type)
 ```
+# Rank Data Usage
+`RankData` is a cached object which can be get from an instance of `AquaCoreAPI` class.
+
+Getting any server's rank info
+`RankData rankData = AquaCoreAPI.INSTANCE.getRankByName(String);`
+
+Getting player's highest rank
+`RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
 
 Now you have access to different methods showed bellow.
 ```java

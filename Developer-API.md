@@ -43,8 +43,7 @@ Once you get to the `Grant` object you will have access to different methods sho
 ```
 
 # PlayerData Usage
-PlayerData object is related to online player and requires `UUID` to be accessed.
-To get access to specific player's data use the following code.
+PlayerData object is related to an online player and requires `UUID` to be accessed. To get access to specific player's data use the following code
 
 `PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 

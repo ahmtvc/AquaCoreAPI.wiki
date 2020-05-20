@@ -1,4 +1,4 @@
-AquaCore has its own public API for all the developers out there. Here you have explanation on how to use the API and easily get AquaCore info into your plugin. Most of the methods in API are read-only.
+AquaCore has its own public API for all the developers out there. Here you have an explanation on how to use the API and easily get AquaCore info into your plugin. Most of the methods in API are read-only.
 # Usage guide
 * [Adding AquaCore to your project](#adding-dependency)
 * [Player Data](#playerdata-usage)
@@ -30,7 +30,7 @@ Grant system will contain all granted/removed/expired rank's data
 
 To get `Grant`as a object you need to access `PlayerData` object first, [read here](#playerdata-usage).
 
-Once you get to the `Grant` object you will have access to different methods showed bellow.
+Once you get to the `Grant` object you will have access to different methods shown bellow.
 ```java
     public boolean hasExpired() 
     public boolean isActiveSomewhere() 
@@ -48,7 +48,7 @@ To get access to specific player's data use the following code.
 
 `PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 
-Now you have access to different methods showed bellow.
+Now you have access to different methods shown bellow.
 ```java
     public boolean hasPermission(String permission)
     public boolean hasDefaultGrant() 
@@ -79,7 +79,7 @@ This method requires UUID or String(player's name) as argument.
 
 `GlobalPlayer globalPlayer = AquaCoreAPI.INSTANCE.getGlobalPlayer(UUID|String);`
 
-Now you have access to different methods showed bellow.
+Now you have access to different methods shown bellow.
 ```java
     public String getName()
     public String getAddress()
@@ -109,7 +109,7 @@ PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);
 PunishData punishData = playerData.getPunishData();
 ```
 
-Now you have access to different methods showed bellow.
+Now you have access to different methods shown bellow.
 ```java
     public Set<Punishment> getPunishments()
     public boolean isBanned()
@@ -131,7 +131,7 @@ Getting any server's rank info
 Getting player's highest rank
 `RankData rankData = AquaCoreAPI.INSTANCE.getPlayerRank(UUID);`
 
-Now you have access to different methods showed bellow.
+Now you have access to different methods shown bellow.
 ```java
     public ChatColor getColor() 
     public String getPrefix() 
@@ -170,7 +170,7 @@ OfflinePunishData data = new OfflinePunishData(String).load().loadAlts();
 OfflinePunishData data = new OfflinePunishData(String).load(false).loadAlts();
 ```
 
-Once you have initialized this object you will have access to different methods showed bellow.
+Once you have initialized this object you will have access to different methods shown bellow.
 ```java
     public List<Punishment> getPunishments() 
     public List<Alt> getAlts()

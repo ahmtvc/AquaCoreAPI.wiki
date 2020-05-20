@@ -6,7 +6,7 @@ Command Permissions and Aliases
 
 * All permissions that will grant access to any command is viewable in **commands.yml** file with all their aliases, if there are any.
 
-Note: You can not change any permissions or aliases in the **commands.yml** file. It is there for informative purposes. If however you try to change something * nothing will happen.
+Note: You can not change any permissions or aliases in the **commands.yml** file. It is there for informative purposes. If however you try to change something - nothing will happen.
 Other Permissions
 
 * aqua.staff.auth Gives access to use /auth and requires staff to authenticate themselves. 

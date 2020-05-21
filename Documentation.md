@@ -55,3 +55,34 @@ Other Permissions
 * `aqua.enchant.level.hard` This permission allows player to enchant items with max level 21.
 * `aqua.enchant.level.bypass` This permission allows player to enchant items with max level 9999.
 * `aqua.punishments.join.alert` Allows player to see alerts when banned player tries to join server.
+
+PlaceholderAPI Placeholders
+
+```java
+%aqua_player_rank% - get player rank name
+%aqua_player_color% - get color name of the player
+%aqua_player_prefix% - get prefix of the player
+%aqua_player_tag% - get player tag
+%aqua_player_suffix% - get suffix of the player
+%aqua_player_coins% - get coins of the player
+%aqua_player_rank_name% - get rank name without any color codes
+%aqua_player_rank_weight% - get rank weight
+%aqua_player_vanish_prefix% - get vanish prefix if player is vanished
+%aqua_player_staffmode_prefix% - get staff mode prefix if player is in staff mode
+%aqua_player_rank_duration% - get player's rank duration
+```
+MVdWPlaceholderAPI Placeholders
+
+```java
+{player_rank} - get player rank name
+{player_color} - get color name of the player
+{player_prefix} - get prefix of the player
+{player_tag} - get player tag
+{player_suffix} - get suffix of the player
+{player_coins} - get coins of the player
+{player_rank_name} - get rank name without any color codes
+{player_rank_weight} - get rank weight
+{player_vanish_prefix} - get vanish prefix if player is vanished
+{player_staffmode_prefix} - get staff mode prefix if player is in staff mode
+{player_rank_duration} - get player's rank duration
+```

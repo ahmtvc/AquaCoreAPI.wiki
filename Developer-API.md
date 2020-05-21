@@ -278,6 +278,7 @@ public class PlayerUnPunishEvent extends AquaEvent {
         throw new IllegalPluginAccessException("API is not registered");
     }
 }
+```
 ### PlayerUnPunishEvent 
 ```java
 /**

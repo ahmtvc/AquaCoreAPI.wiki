@@ -16,6 +16,7 @@ AquaCore has its own public API for all the developers out there. Here you have 
   * [PlayerUnPunishEvent](#PlayerUnPunishEvent)
   * [PlayerReportEvent](#PlayerReportEvent)
   * [VanishUpdateEvent](#VanishUpdateEvent)
+  * [NameMCVerificationChangeEvent](#NameMCVerificationChangeEvent)
 
 ![Design](https://i.imgur.com/L0ADn4x.png)
 
@@ -339,6 +340,25 @@ public class PlayerReportEvent extends AquaEvent {
 public class VanishUpdateEvent extends AquaEvent {
 
     public Player getPlayer() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```
+### NameMCVerificationChangeEvent
+```java
+/**
+ * Event called whenever player likes your server on NameMC (NameMC is updating every 5 minutes per user)
+ */
+public class NameMCVerificationChangeEvent extends AquaEvent {
+
+    private PlayerData playerData;
+    private boolean finalLiked;
+
+    public PlayerData getPlayerData() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public boolean isFinalLiked() {
         throw new IllegalPluginAccessException("API is not registered");
     }
 }

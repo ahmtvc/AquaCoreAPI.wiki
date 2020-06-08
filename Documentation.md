@@ -55,6 +55,8 @@ Other Permissions
 * `aqua.enchant.level.hard` This permission allows player to enchant items with max level 21.
 * `aqua.enchant.level.bypass` This permission allows player to enchant items with max level 9999.
 * `aqua.punishments.join.alert` Allows player to see alerts when banned player tries to join server.
+* `aqua.command.clear.other` Allows you to clear inventory of other players
+* `aqua.command.heal.other` Allows you to heal other players
 
 PlaceholderAPI Placeholders
 

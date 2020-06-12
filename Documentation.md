@@ -17,6 +17,7 @@ Other Permissions
 * `aqua.name.color.<color>` Gives access to use specified name color.
 * `aqua.command.coins.admin` Gives access to use /coins <set/add/remove>. Requires aqua.command.coins.
 * `aqua.helpop.see` Gives access to see /helpop messages.
+* `aqua.reports.see` Gives access to see /report messages.
 * `aqua.command.gamemode.other` Gives access to change other peoples gamemode.
 * `aqua.messages.bypass.toggled` Allows player to message player even if he has toggled messages.
 * `aqua.messages.bypass.ignore` Allows player to message player even if he is ignoring him.

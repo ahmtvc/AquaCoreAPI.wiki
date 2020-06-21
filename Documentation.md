@@ -9,6 +9,8 @@ Command Permissions and Aliases
 Note: You can not change any permissions or aliases in the **commands.yml** file. It is there for informative purposes. If however you try to change something - nothing will happen.
 Other Permissions
 
+* `aqua.command.staff.other` Allows you to /staff other players
+* `aqua.command.vanish.other` Allows you to /vanish other players
 * `aqua.staff.auth` Gives access to use /auth and requires staff to authenticate themselves. 
 * `aqua.command.auth.reset` Allows to reset Authentication.
 * `aqua.command.chatcolor` Gives access to use /cc or /chatcolor.

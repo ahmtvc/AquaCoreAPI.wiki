@@ -76,6 +76,9 @@ PlaceholderAPI Placeholders
 %aqua_player_vanish_prefix% - get vanish prefix if player is vanished
 %aqua_player_staffmode_prefix% - get staff mode prefix if player is in staff mode
 %aqua_player_rank_duration% - get player's rank duration
+%aqua_player_is_staffmode% - returns true of false if player is in staffmode
+%aqua_player_is_vanished% - returns true or false if player is vanished
+%aqua_player_is_disguised% - returns true or false if player is disguised
 ```
 MVdWPlaceholderAPI Placeholders
 
@@ -91,4 +94,7 @@ MVdWPlaceholderAPI Placeholders
 {player_vanish_prefix} - get vanish prefix if player is vanished
 {player_staffmode_prefix} - get staff mode prefix if player is in staff mode
 {player_rank_duration} - get player's rank duration
+{player_is_staffmode} - returns true of false if player is in staffmode
+{player_is_vanished} - returns true or false if player is vanished
+{player_is_disguised} - returns true or false if player is disguised
 ```

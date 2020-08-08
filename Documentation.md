@@ -11,6 +11,7 @@ Other Permissions
 
 * `aqua.update.notification.alert` Allows you to receive notifications if you're not running latest version
 * `aqua.command.staff.other` Allows you to /staff other players
+* `aqua.staff.list` Allows you to be shown in /stafflist
 * `aqua.command.vanish.other` Allows you to /vanish other players
 * `aqua.staff.auth` Gives access to use /auth and requires staff to authenticate themselves. 
 * `aqua.command.auth.reset` Allows to reset Authentication.

@@ -62,7 +62,10 @@ Other Permissions
 * `aqua.punishments.join.alert` Allows player to see alerts when banned player tries to join server.
 * `aqua.command.clear.other` Allows you to clear inventory of other players
 * `aqua.command.heal.other` Allows you to heal other players
+
 * `aqua.disguise.rank.<rank_name>` Give player permission to disguise to specific rank
+* `aqua.command.undisguise.other` Allows you to un-disguise someone else using /undisguise <player>
+* `aqua.command.disguise.name` Allows you to choose your name upon disguise (/disguise <name>)
 
 PlaceholderAPI Placeholders
 

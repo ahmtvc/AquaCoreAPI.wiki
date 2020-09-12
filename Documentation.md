@@ -84,6 +84,7 @@ PlaceholderAPI Placeholders
 %aqua_player_is_staffmode% - returns true of false if player is in staffmode
 %aqua_player_is_vanished% - returns true or false if player is vanished
 %aqua_player_is_disguised% - returns true or false if player is disguised
+%aqua_player_rank_color% - returns the color of player's highest rank
 ```
 MVdWPlaceholderAPI Placeholders
 

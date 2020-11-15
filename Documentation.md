@@ -72,8 +72,10 @@ PlaceholderAPI Placeholders
 ```java
 %aqua_player_rank% - get player rank name
 %aqua_player_color% - get color name of the player
+%aqua_player_chat_color% - get chat color of the player
 %aqua_player_prefix% - get prefix of the player
 %aqua_player_tag% - get player tag
+%aqua_player_tag_color% - get player's tag color
 %aqua_player_suffix% - get suffix of the player
 %aqua_player_coins% - get coins of the player
 %aqua_player_rank_name% - get rank name without any color codes
@@ -85,14 +87,19 @@ PlaceholderAPI Placeholders
 %aqua_player_is_vanished% - returns true or false if player is vanished
 %aqua_player_is_disguised% - returns true or false if player is disguised
 %aqua_player_rank_color% - returns the color of player's highest rank
+%aqua_player_count% - returns online count of players not counting players that are vanished for the player seeing the count
+%aqua_player_nick% - returns player's nick if the player is nicked otherwise it will return default name
+%aqua_server_status_<server>% - get status of a server
 ```
 MVdWPlaceholderAPI Placeholders
 
 ```java
 {player_rank} - get player rank name
 {player_color} - get color name of the player
+{player_chat_color} - get chat color of the player
 {player_prefix} - get prefix of the player
 {player_tag} - get player tag
+{player_tag_color} - get player's tag color
 {player_suffix} - get suffix of the player
 {player_coins} - get coins of the player
 {player_rank_name} - get rank name without any color codes
@@ -103,4 +110,7 @@ MVdWPlaceholderAPI Placeholders
 {player_is_staffmode} - returns true of false if player is in staffmode
 {player_is_vanished} - returns true or false if player is vanished
 {player_is_disguised} - returns true or false if player is disguised
+{player_rank_color} - returns the color of player's highest rank
+{player_count} - returns online count of players not counting players that are vanished for the player seeing the count
+{player_nick} - returns player's nick if the player is nicked otherwise it will return default name
 ```

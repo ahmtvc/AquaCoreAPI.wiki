@@ -52,10 +52,12 @@ Other Permissions
 * `aqua.punish.priority.<1-50>` 1 is the lowest and 50 is the highest. Lower priority players can not punish higher priority or same priority as they are.
 * `aqua.tags.<tagName>` Gives access to use specified tag. Requires aqua.command.tags.
 * `aqua.chat.color.all` Grants player to access all chat colors in /cc or /chatcolor
+* `aqua.name.color.all` Grants player to access all name colors in /color
 * `aqua.grant.disallow.<rankName>` Does not allow player to grant specified rank. Even if player has aqua.grant.all.
 * `aqua.tags.all` Grants player access to all tags in /tags.
 * `aqua.server.status.messages` Allows player to view server status messages from ServerManager.
 * `punishments.see.silent` Allows player to view silent punishments messages.
+* `punishments.clear.history` Allows player to clear non active punishments in history /c
 * `aqua.staff.join.messages` Allows player to view all staff join,leave and switch server messages.
 * `aqua.enchant.level.hard` This permission allows player to enchant items with max level 21.
 * `aqua.enchant.level.bypass` This permission allows player to enchant items with max level 9999.

@@ -68,6 +68,7 @@ Other Permissions
 * `aqua.disguise.rank.<rank_name>` Give player permission to disguise to specific rank
 * `aqua.command.undisguise.other` Allows you to un-disguise someone else using /undisguise <player>
 * `aqua.command.disguise.name` Allows you to choose your name upon disguise (/disguise <name>)
+* `aqua.tags.change.color` Allows you to change color of your applied tag
 
 PlaceholderAPI Placeholders
 
@@ -92,27 +93,4 @@ PlaceholderAPI Placeholders
 %aqua_player_count% - returns online count of players not counting players that are vanished for the player seeing the count
 %aqua_player_nick% - returns player's nick if the player is nicked otherwise it will return default name
 %aqua_server_status_<server>% - get status of a server
-```
-MVdWPlaceholderAPI Placeholders
-
-```java
-{player_rank} - get player rank name
-{player_color} - get color name of the player
-{player_chat_color} - get chat color of the player
-{player_prefix} - get prefix of the player
-{player_tag} - get player tag
-{player_tag_color} - get player's tag color
-{player_suffix} - get suffix of the player
-{player_coins} - get coins of the player
-{player_rank_name} - get rank name without any color codes
-{player_rank_weight} - get rank weight
-{player_vanish_prefix} - get vanish prefix if player is vanished
-{player_staffmode_prefix} - get staff mode prefix if player is in staff mode
-{player_rank_duration} - get player's rank duration
-{player_is_staffmode} - returns true of false if player is in staffmode
-{player_is_vanished} - returns true or false if player is vanished
-{player_is_disguised} - returns true or false if player is disguised
-{player_rank_color} - returns the color of player's highest rank
-{player_count} - returns online count of players not counting players that are vanished for the player seeing the count
-{player_nick} - returns player's nick if the player is nicked otherwise it will return default name
 ```

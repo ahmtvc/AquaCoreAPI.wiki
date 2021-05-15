@@ -280,30 +280,6 @@ public class PlayerUnPunishEvent extends AquaEvent {
     }
 }
 ```
-### PlayerUnPunishEvent 
-```java
-/**
- * Event called whenever player or console tries to un-punish someone
- */
-public class PlayerUnPunishEvent extends AquaEvent {
-
-    public OfflinePunishData getData() {
-        throw new IllegalPluginAccessException("API is not registered");
-    }
-
-    public Punishment getPunishment() {
-        throw new IllegalPluginAccessException("API is not registered");
-    }
-
-    public boolean isCancelled() {
-        throw new IllegalPluginAccessException("API is not registered");
-    }
-
-    public boolean setCancelled(boolean value) {
-        throw new IllegalPluginAccessException("API is not registered");
-    }
-}
-```
 ### PlayerReportEvent 
 ```java
 /**

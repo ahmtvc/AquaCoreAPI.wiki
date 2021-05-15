@@ -339,4 +339,47 @@ public class NameMCVerificationChangeEvent extends AquaEvent {
     }
 }
 ```
+### PlayerDisguiseEvent
+#getDisguisedRank() is nullable.
+```java
+public class PlayerDisguiseEvent extends AquaEvent {
 
+    public Player getPlayer() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public String getPreviousName() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public String getCurrentName() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public String getDisguisedRank() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```
+### PlayerUnDisguiseEvent
+#getPlayer() and #getDisguisedRank() are nullable.
+```java
+public class PlayerUnDisguiseEvent extends AquaEvent {
+
+    public Player getPlayer() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public String getPreviousName() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public String getCurrentName() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+
+    public String getDisguisedRank() {
+        throw new IllegalPluginAccessException("API is not registered");
+    }
+}
+```

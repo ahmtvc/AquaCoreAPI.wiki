@@ -17,6 +17,8 @@ AquaCore has its own public API for all the developers out there. Here you have 
   * [PlayerReportEvent](#PlayerReportEvent)
   * [VanishUpdateEvent](#VanishUpdateEvent)
   * [NameMCVerificationChangeEvent](#NameMCVerificationChangeEvent)
+  * [PlayerDisguiseEvent](#PlayerDisguiseEvent)
+  * [PlayerUnDisguiseEvent](#PlayerUnDisguiseEvent)
 
 ![Design](https://i.imgur.com/L0ADn4x.png)
 

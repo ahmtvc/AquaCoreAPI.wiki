@@ -55,6 +55,7 @@ Other Permissions
 * `aqua.name.color.all` Grants player to access all name colors in /color
 * `aqua.grant.disallow.<rankName>` Does not allow player to grant specified rank. Even if player has aqua.grant.all.
 * `aqua.tags.all` Grants player access to all tags in /tags.
+* `aqua.grants.remove.bypass` - Permission to remove grants that you didn't granted.
 * `aqua.server.status.messages` Allows player to view server status messages from ServerManager.
 * `punishments.see.silent` Allows player to view silent punishments messages.
 * `punishments.clear.history` Allows player to clear non active punishments in history /c

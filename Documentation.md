@@ -37,6 +37,7 @@ Other Permissions
 * `aqua.mute.permanent` Allows to execute permanent mutes.
 * `aqua.grant.all` Allows player to grant other user rank that is also higher than his own.
 * `aqua.command.tags` Gives access to use /tag or /tags.
+* `aqua.command.tags.edit` Gives access to edit tags
 * `aqua.chat.colorcodes` Allows player to use color and formatting codes in chat.
 * `aqua.chat.bypass.global.chat.setting` Player with this permission will see global chat messages even if set to 'No'.
 * `aqua.chat.bypass.muted` Allows player to bypass chat mute.

@@ -102,8 +102,8 @@ Now you have access to different methods shown bellow.
     public void sendMessage(String message) 
     public void playSound(String sound) 
 ```
-# PunishData Usage
-To get access to specific player's data use the following code
+# Punish data Usage
+To get access to specific player's punishments data use the following code
 
 `PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 

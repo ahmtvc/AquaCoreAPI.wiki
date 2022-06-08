@@ -103,15 +103,12 @@ Now you have access to different methods shown bellow.
     public void playSound(String sound) 
 ```
 # PunishData Usage
-`PunishData` is an object which can be accessed via `PlayerData`. Once you get `PlayerData` you will have access to a new method (`getPunishData`)
+To get access to specific player's data use the following code
 
-Example:
-```java
-PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);
-PunishData punishData = playerData.getPunishData();
-```
+`PlayerData playerData = AquaCoreAPI.INSTANCE.getPlayerData(UUID);`
 
-Now you have access to different methods shown bellow.
+Once you get `PlayerData` you will have access to punishments related methods shown bellow.
+
 ```java
     public Set<Punishment> getPunishments()
     public boolean isBanned()
